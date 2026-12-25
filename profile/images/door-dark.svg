@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-125 -44 250 78" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<style>.a { opacity: var(--o); } @media (prefers-reduced-motion: no-preference) { .g { stroke-dasharray: 1 2; animation: draw 1.1s cubic-bezier(0.16, 1, 0.3, 1) both; } .a { stroke-dasharray: 1 2; animation: draw 1.5s cubic-bezier(0.16, 1, 0.3, 1) both calc(0.45s + var(--n) * 0.07s), signal 9s linear infinite calc(4s + var(--n) * 0.09s); } .p { animation: come 0.6s cubic-bezier(0.16, 1, 0.3, 1) both 1.5s; } .d { animation: come 0.6s cubic-bezier(0.16, 1, 0.3, 1) both 2s; } } @keyframes draw { from { stroke-dashoffset: 1.02; } to { stroke-dashoffset: 0; } } @keyframes come { from { opacity: 0; } } @keyframes signal { 0%, 16%, 100% { opacity: var(--o); } 5% { opacity: calc(var(--o) * 0.35 + 0.02); } }</style>
+<path class="g" pathLength="1" d="M-123 28H123"/>
+<path class="a" pathLength="1" style="--n:1;--o:1" d="M-5 23V0A5 5 0 0 1 5 0V23"/>
+<path class="a" pathLength="1" style="--n:2;--o:1" d="M-10 23V0A10 10 0 0 1 10 0V23"/>
+<path class="a" pathLength="1" style="--n:3;--o:1" d="M-15 23V0A15 15 0 0 1 15 0V23"/>
+<path class="a" pathLength="1" style="--n:4;--o:1" d="M-20 23V0A20 20 0 0 1 20 0V23"/>
+<path class="a" pathLength="1" style="--n:5;--o:1" d="M-25 23V0A25 25 0 0 1 25 0V23"/>
+<path class="a" pathLength="1" style="--n:6;--o:0.574" d="M-30 23V0A30 30 0 0 1 30 0V23"/>
+<path class="a" pathLength="1" style="--n:7;--o:0.529" d="M-35 23V0A35 35 0 0 1 35 0V23"/>
+<path class="a" pathLength="1" style="--n:8;--o:0.486" d="M-40 23V0A40 40 0 0 1 40 0V23"/>
+<path class="a" pathLength="1" style="--n:9;--o:0.444" d="M-45 23V0A45 45 0 0 1 45 0V23"/>
+<path class="a" pathLength="1" style="--n:10;--o:0.403" d="M-50 23V0A50 50 0 0 1 50 0V23"/>
+<path class="a" pathLength="1" style="--n:11;--o:0.363" d="M-55 23V0A55 55 0 0 1 55 0V23"/>
+<path class="a" pathLength="1" style="--n:12;--o:0.325" d="M-60 23V0A60 60 0 0 1 60 0V23"/>
+<path class="a" pathLength="1" style="--n:13;--o:0.288" d="M-65 23V0A65 65 0 0 1 65 0V23"/>
+<path class="a" pathLength="1" style="--n:14;--o:0.253" d="M-70 23V0A70 70 0 0 1 70 0V23"/>
+<path class="a" pathLength="1" style="--n:15;--o:0.219" d="M-75 23V0A75 75 0 0 1 75 0V23"/>
+<path class="a" pathLength="1" style="--n:16;--o:0.187" d="M-80 23V0A80 80 0 0 1 80 0V23"/>
+<path class="a" pathLength="1" style="--n:17;--o:0.157" d="M-85 23V0A85 85 0 0 1 85 0V23"/>
+<path class="a" pathLength="1" style="--n:18;--o:0.128" d="M-90 23V0A90 90 0 0 1 90 0V23"/>
+<path class="a" pathLength="1" style="--n:19;--o:0.102" d="M-95 23V0A95 95 0 0 1 95 0V23"/>
+<path class="a" pathLength="1" style="--n:20;--o:0.078" d="M-100 23V0A100 100 0 0 1 100 0V23"/>
+<path class="a" pathLength="1" style="--n:21;--o:0.055" d="M-105 23V0A105 105 0 0 1 105 0V23"/>
+<path class="a" pathLength="1" style="--n:22;--o:0.05" d="M-110 23V0A110 110 0 0 1 110 0V23"/>
+<path class="a" pathLength="1" style="--n:23;--o:0.05" d="M-115 23V0A115 115 0 0 1 115 0V23"/>
+<path class="a" pathLength="1" style="--n:24;--o:0.05" d="M-120 23V0A120 120 0 0 1 120 0V23"/>
+<path class="p" d="M0 23V11.25"/>
+<circle class="d" cy="6.25" r="1.7" fill="#E3242B" stroke="none"/>
+</svg>
